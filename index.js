@@ -1,5 +1,5 @@
 console.log("Hello world")
 
-var names = ["yoshitha", "Rishitha"];
+var names = ["akash", "Rishitha"];
 
 console.table(names)
